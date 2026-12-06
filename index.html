@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🎬%3C/text%3E%3C/svg%3E">
+<title>Enaljack Adventure’s – Novidades</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Special+Elite&display=swap">
+<style>
+:root{--paper:#f2e4c0;--paper2:#e6d3a0;--ink:#1b1410;--red:#c9341f;--gold:#f0b429;--mut:#6b5a40;--card:#f8edd0;--bg:#e9d6a5;--on-red:#f8edd0;
+--df:'Bowlby One','Arial Black',Impact,sans-serif;--bf:'Special Elite','Courier New',monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#2b2117;--paper2:#1d160f;--ink:#0d0905;--card:#362a1d;--bg:#1d160f;--mut:#b9a07a;--fg:#f2e4c0}}
+:root[data-theme="dark"]{--paper:#2b2117;--paper2:#1d160f;--ink:#0d0905;--card:#362a1d;--bg:#1d160f;--mut:#b9a07a;--fg:#f2e4c0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg,var(--ink));font:17px/1.5 var(--bf)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+/* efeito de filme antigo */
+.film{position:fixed;inset:0;pointer-events:none;z-index:50}
+.grain{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1  0 0 0 0 .07  0 0 0 0 .04  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.22;animation:grain .5s steps(4) infinite;mix-blend-mode:multiply}
+.vig{background:radial-gradient(ellipse at center,transparent 55%,rgba(40,20,5,.45) 100%)}
+.scratch{background:linear-gradient(90deg,transparent 18%,rgba(255,250,230,.35) 18.15%,transparent 18.3%,transparent 71%,rgba(255,250,230,.25) 71.1%,transparent 71.2%);animation:scr 1.3s steps(5) infinite;opacity:.7}
+@keyframes grain{25%{background-position:-30px 20px}50%{background-position:40px -35px}75%{background-position:-20px -50px}}
+@keyframes scr{25%{transform:translateX(9vw)}50%{transform:translateX(-14vw)}75%{transform:translateX(5vw)}}
+@keyframes flick{0%,100%{opacity:1}50%{opacity:.94}}
+body{animation:flick .18s steps(2) infinite}
+/* cabeçalho */
+.hero{position:relative;overflow:hidden;text-align:center;padding:40px 16px 56px;border-bottom:6px solid var(--ink);
+background:repeating-conic-gradient(from 0deg at 50% 62%,#f6dd8e 0 7deg,#efc65a 7deg 14deg)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 62%,transparent 20%,rgba(120,60,10,.35) 100%)}
+.ring{position:absolute;left:50%;top:62%;width:min(150vw,820px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:5px solid var(--ink);box-shadow:inset 0 0 0 14px rgba(246,221,142,.5),inset 0 0 0 19px var(--ink)}
+.est{position:relative;display:inline-block;font:400 13px var(--bf);letter-spacing:.3em;color:var(--ink);border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:4px 10px;margin-bottom:12px}
+.logo{position:relative;margin:0;font:400 clamp(34px,11.5vw,72px)/1 var(--df);color:var(--red);text-transform:uppercase;transform:rotate(-2deg);
+text-shadow:-3px -3px 0 var(--ink),3px -3px 0 var(--ink),-3px 3px 0 var(--ink),3px 3px 0 var(--ink),0 -4px 0 var(--ink),0 4px 0 var(--ink),-4px 0 0 var(--ink),4px 0 0 var(--ink),0 9px 0 var(--ink),4px 10px 0 var(--ink)}
+.logo small{display:block;color:var(--paper);font-size:.82em;margin-top:6px}
+.banner{position:relative;display:inline-block;margin-top:26px;padding:8px 24px;background:var(--ink);color:var(--gold);font:400 14px var(--df);letter-spacing:.12em;text-transform:uppercase;transform:rotate(1.5deg);box-shadow:5px 5px 0 var(--red)}
+.wrap{max-width:780px;margin:0 auto;padding:0 14px 30px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-26px 0 14px;position:relative;z-index:2}
+.stat{background:var(--card);border:4px solid var(--ink);border-radius:50% / 14%;box-shadow:4px 4px 0 var(--ink);padding:8px 4px;text-align:center}
+.stat b{display:block;font:400 22px var(--df);color:var(--red)}
+.stat span{color:var(--mut);font-size:14px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;gap:8px;padding:12px 0;background:var(--bg)}
+.tab{flex:1;font:400 12px var(--df);letter-spacing:.06em;color:var(--fg,var(--ink));background:var(--card);padding:11px 2px;cursor:pointer;border:4px solid var(--ink);border-radius:6px;box-shadow:0 4px 0 var(--ink)}
+.tab.on{background:var(--red);color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+.btn{font:400 13px var(--df);letter-spacing:.06em;color:var(--ink);background:var(--gold);padding:11px 16px;cursor:pointer;border:4px solid var(--ink);border-radius:6px;box-shadow:0 4px 0 var(--ink)}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.btn.red{background:var(--red);color:var(--on-red)}
+.btn.sm{font:400 11px var(--bf);padding:5px 9px;background:transparent;color:var(--fg,var(--ink));box-shadow:none;border-width:2px}
+.card{background:var(--card);border:4px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--ink);padding:14px;margin:0 6px 22px 0;position:relative}
+.card::after{content:"";position:absolute;inset:4px;border:1.5px solid var(--ink);opacity:.35;pointer-events:none;border-radius:3px}
+.feat{background:linear-gradient(var(--card),var(--paper))}
+.star{position:absolute;top:-18px;right:-8px;z-index:3;width:68px;height:68px;display:grid;place-items:center;background:var(--red);color:var(--gold);font:400 13px var(--df);transform:rotate(12deg);clip-path:polygon(50% 0,61% 20%,82% 10%,80% 33%,100% 40%,84% 56%,96% 77%,73% 77%,66% 100%,50% 84%,34% 100%,27% 77%,4% 77%,16% 56%,0 40%,20% 33%,18% 10%,39% 20%)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--mut);font-size:15px}
+.chip{font:400 11px var(--df);letter-spacing:.08em;color:var(--on-red);padding:3px 8px;border:3px double var(--ink);transform:rotate(-2deg);text-transform:uppercase}
+.t-att{background:#2d5d8f}.t-dlc{background:#7b3a8a}.t-fix{background:#2f7a3d}.t-avi{background:var(--red)}
+.ver{font:400 14px var(--df);color:var(--fg,var(--ink))}
+h2{margin:8px 0 8px;font:400 22px/1.15 var(--df);color:var(--fg,var(--ink))}
+.body p,.body li{margin:4px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+.body ul{list-style:none;padding:0;margin:8px 0}
+.body li{padding-left:30px;position:relative}
+.body li::before{position:absolute;left:0;top:2px;width:22px;height:22px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;font:400 13px/1 var(--df);color:var(--on-red)}
+.body .add::before{content:"+";background:#2f7a3d}.body .chg::before{content:"~";background:#2d5d8f}.body .fx::before{content:"!";background:var(--red)}
+input,textarea,select{width:100%;font:inherit;color:var(--fg,var(--ink));background:var(--paper);border:3px solid var(--ink);border-radius:4px;padding:8px;margin:0 0 10px}
+textarea{min-height:110px;resize:vertical}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.acts{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-top:8px}
+.note,.empty{color:var(--mut);text-align:center;padding:14px}
+.lock{text-align:center}
+.lock .ic{font-size:44px;line-height:1}
+.adm{font:400 12px var(--df);color:var(--red);letter-spacing:.1em}
+.av{width:42px;height:42px;flex:none;display:grid;place-items:center;border:3px solid var(--ink);border-radius:50%;color:#fff;font:400 18px var(--df)}
+.post{display:flex;gap:12px}.post>div{flex:1;min-width:0}
+.cnt{color:var(--mut);margin-right:auto}
+.files img,.files video{max-width:100%;border:3px solid var(--ink);display:block;margin:8px 0}
+.file{display:block;margin:6px 0;padding:8px 10px;border:3px solid var(--ink);border-radius:4px;background:var(--gold);color:var(--ink);text-decoration:none;font:400 15px var(--bf);overflow-wrap:anywhere}
+.orn{text-align:center;color:var(--red);letter-spacing:.6em;margin:2px 0 14px}
+footer{text-align:center;color:var(--mut);padding:6px 0 24px;font-size:14px}
+@media (prefers-reduced-motion:reduce){body,.grain,.scratch{animation:none}}
+#status{margin:0 0 14px;border:3px dashed var(--ink);background:var(--card)}
+input[type=file]{display:none}
+</style>
+</head>
+<body>
+<div class="film grain"></div><div class="film scratch"></div><div class="film vig"></div>
+<header class="hero">
+  <div class="ring"></div>
+  <div class="est">★ EST. 1930 ★</div>
+  <h1 class="logo">Enaljack<small>Adventure’s</small></h1>
+  <div class="banner">Novidades &amp; Comunidade</div>
+</header>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b id="s1">0</b><span>posts</span></div>
+    <div class="stat"><b id="s2">–</b><span>versão</span></div>
+    <div class="stat"><b id="s3">0</b><span>comunidade</span></div>
+  </div>
+  <nav>
+    <button class="tab on" data-t="u">NOVIDADES</button>
+    <button class="tab" data-t="c">COMUNIDADE</button>
+    <button class="tab" data-t="k">🔑 DEV</button>
+  </nav>
+  <div id="status" class="note">Carregando…</div>
+  <main id="view"></main>
+  <div class="orn">✦ ✦ ✦</div>
+  <footer>© 1930 Enaljack Adventure’s · Todos os direitos reservados ao diabinho</footer>
+</div>
+
+<script>
+/* ====== CONFIGURAÇÃO (preencha depois de criar o Supabase) ====== */
+const CONFIG={ SUPABASE_URL:'', SUPABASE_ANON_KEY:'' };
+/* ================================================================= */
+const REMOTE=!!(CONFIG.SUPABASE_URL&&CONFIG.SUPABASE_ANON_KEY);
+const DEV_HASH='e8be4f48b60dd68f53311be5a4ae61ebc47e4b9e8ea88d8f7bb74764611ad92e'; // só usado no modo demonstração
+const MAX_FILE=1.5*1048576, MAX_TOTAL=3*1048576;
+let tab='u', unlocked=false, adminCode='', updates=[], posts=[], confirmId=null, sig='';
+const $=s=>document.querySelector(s);
+const view=$('#view'), status=$('#status');
+
+function h(tag,attrs,...kids){
+  const e=document.createElement(tag);
+  for(const k in (attrs||{})){
+    if(k==='class')e.className=attrs[k];
+    else if(k.startsWith('on'))e.addEventListener(k.slice(2),attrs[k]);
+    else e.setAttribute(k,attrs[k]);
+  }
+  kids.flat().forEach(c=>{ if(c!=null)e.append(c.nodeType?c:document.createTextNode(c)); });
+  return e;
+}
+const fmt=t=>new Date(t).toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'});
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const norm=s=>s.replace(/[\s-]/g,'').toUpperCase();
+const TAGS={att:'Atualização',dlc:'DLC',fix:'Correção',avi:'Aviso'};
+const hue=s=>{let n=0;for(const c of String(s))n=(n*31+c.charCodeAt(0))%360;return n;};
+const LS={
+  get:(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}},
+  set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}
+};
+async function sha(s){
+  const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));
+  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+}
+
+/* ---------- camada de dados: Supabase ou modo demonstração ---------- */
+async function api(path,opt={}){
+  const K=CONFIG.SUPABASE_ANON_KEY;
+  const r=await fetch(CONFIG.SUPABASE_URL.replace(/\/$/,'')+'/rest/v1/'+path,{...opt,headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json',...(opt.headers||{})}});
+  if(!r.ok){let m='';try{m=(await r.json()).message;}catch(e){}throw new Error(m||('Erro '+r.status));}
+  const t=await r.text();return t?JSON.parse(t):null;
+}
+const store={
+  async load(){
+    if(REMOTE){
+      [updates,posts]=await Promise.all([
+        api('updates?select=*&order=created_at.desc&limit=50'),
+        api('posts?select=*&order=created_at.desc&limit=100')]);
+    }else{ updates=LS.get('ej_updates',[]); posts=LS.get('ej_posts',[]); }
+  },
+  async addPost(author,text){
+    if(REMOTE)return api('posts',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({author,text})});
+    posts.unshift({id:uid(),author,text,created_at:new Date().toISOString()});
+    if(!LS.set('ej_posts',posts))throw new Error('Sem espaço no navegador');
+  },
+  async checkCode(code){
+    if(REMOTE)return (await api('rpc/is_admin',{method:'POST',body:JSON.stringify({code})}))===true;
+    return (await sha(norm(code)))===DEV_HASH;
+  },
+  async addUpdate(u){
+    if(REMOTE)return api('rpc/admin_post_update',{method:'POST',body:JSON.stringify({code:adminCode,p_title:u.title,p_version:u.version,p_tag:u.tag,p_body:u.body,p_link:u.link,p_files:u.files})});
+    updates.unshift({id:uid(),...u,created_at:new Date().toISOString()});
+    if(!LS.set('ej_updates',updates)){updates.shift();throw new Error('Sem espaço no navegador (use arquivos menores)');}
+  },
+  async del(kind,id){
+    if(REMOTE)return api('rpc/admin_delete',{method:'POST',body:JSON.stringify({code:adminCode,kind,p_id:id})});
+    if(kind==='update'){updates=updates.filter(x=>x.id!==id);LS.set('ej_updates',updates);}
+    else{posts=posts.filter(x=>x.id!==id);LS.set('ej_posts',posts);}
+  }
+};
+
+function go(t){
+  tab=t;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.t===t));
+  render();
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>go(b.dataset.t)));
+
+async function refresh(first){
+  try{
+    await store.load();
+    status.hidden=!(!REMOTE);
+    if(!REMOTE)status.textContent='⚠ Modo demonstração: os dados ficam só neste aparelho. Configure o Supabase no início do index.html.';
+    const s=JSON.stringify([updates,posts]);
+    const typing=/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||'');
+    if(first||(s!==sig&&!typing)){sig=s;render();}
+  }catch(e){ status.hidden=false; status.textContent='Não foi possível carregar: '+e.message; }
+}
+
+function render(){
+  $('#s1').textContent=updates.length;
+  $('#s2').textContent=(updates.find(u=>u.version)||{}).version||'–';
+  $('#s3').textContent=posts.length;
+  view.replaceChildren();
+  view.append(tab==='u'?renderUpdates():tab==='c'?renderCommunity():renderCode());
+}
+
+function renderBody(text){
+  const box=h('div',{class:'body'});let ul=null;
+  const map={'+':'add','~':'chg','!':'fx'};
+  String(text).split('\n').forEach(l=>{
+    const m=l.match(/^([+~!])\s*(.+)/);
+    if(m){ if(!ul){ul=h('ul');box.append(ul);} ul.append(h('li',{class:map[m[1]]},m[2])); }
+    else if(l.trim()){ ul=null; box.append(h('p',{},l)); }
+  });
+  return box;
+}
+function fsize(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round(n/1024))+' KB';}
+function renderFiles(u){
+  const fs=Array.isArray(u.files)?u.files:[];
+  const lk=typeof u.link==='string'&&/^https:\/\//.test(u.link)?u.link:'';
+  if(!fs.length&&!lk)return null;
+  const box=h('div',{class:'files'});
+  fs.forEach(f=>{
+    if(!f||typeof f.data!=='string'||!f.data.startsWith('data:'))return;
+    const nm=String(f.name||'arquivo'), isImg=/^data:image\/(png|jpeg|gif|webp);base64,/.test(f.data);
+    if(isImg)box.append(h('img',{src:f.data,alt:nm,loading:'lazy'}));
+    box.append(h('a',{class:'file',href:f.data,download:nm},(/\.html?$/i.test(nm)?'🌐 ':'📎 ')+nm+' · '+fsize(Number(f.size)||0)));
+  });
+  if(lk)box.append(h('a',{class:'file',href:lk,target:'_blank',rel:'noopener noreferrer'},'🔗 Abrir link de download'));
+  return box;
+}
+function delBtn(id,fn){
+  return h('div',{class:'acts'},h('button',{class:'btn sm',onclick:async()=>{
+    if(confirmId!==id){confirmId=id;render();return;}
+    confirmId=null;try{await fn();await refresh();}catch(e){}render();
+  }},confirmId===id?'CONFIRMAR?':'APAGAR'));
+}
+
+/* ---------- Novidades ---------- */
+function renderUpdates(){
+  const box=h('div');
+  if(!unlocked){
+    box.append(h('div',{class:'card lock'},h('div',{class:'ic'},'🔒'),
+      h('div',{class:'adm'},'PAINEL ADMIN BLOQUEADO'),
+      h('p',{class:'body',style:'color:var(--mut)'},'Use o código na aba DEV para desbloquear.'),
+      h('button',{class:'btn',onclick:()=>go('k')},'DESBLOQUEAR')));
+  }else{
+    const title=h('input',{placeholder:'Título (ex.: DLC Barão do Avião chegou!)',maxlength:'120'});
+    const ver=h('input',{placeholder:'Versão (ex.: v1.2)',maxlength:'20'});
+    const tag=h('select',{},Object.entries(TAGS).map(([k,v])=>h('option',{value:k},v)));
+    const body=h('textarea',{placeholder:'O que mudou? Comece linhas com + (novo), ~ (mudou) ou ! (corrigido).',maxlength:'4000'});
+    const link=h('input',{placeholder:'Link de download (https://…) – ex.: Drive, itch.io',maxlength:'300'});
+    const err=h('div',{class:'note'});err.hidden=true;
+    const picked=[], fileBox=h('div');
+    const fin=h('input',{type:'file',multiple:'',accept:'.png,.jpg,.jpeg,.gif,.webp,.pdf,.txt,.md,.json,.csv,.html,.htm'});
+    fin.hidden=true;
+    const total=()=>picked.reduce((n,f)=>n+f.size,0);
+    const showFiles=()=>fileBox.replaceChildren(...picked.map((f,i)=>h('div',{class:'meta',style:'margin:4px 0'},'📎 '+f.name+' ('+fsize(f.size)+')',h('button',{class:'btn sm',onclick:()=>{picked.splice(i,1);showFiles();}},'REMOVER'))));
+    fin.addEventListener('change',async()=>{
+      for(const f of fin.files){
+        if(f.size>MAX_FILE||total()+f.size>MAX_TOTAL){err.hidden=false;err.textContent='“'+f.name+'” é grande demais (máx. 1,5 MB por arquivo e 3 MB no total). Use o campo de link.';continue;}
+        const data=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f);});
+        picked.push({name:f.name,size:f.size,data});
+      }
+      fin.value='';showFiles();
+    });
+    box.append(h('div',{class:'card'},
+      h('div',{class:'adm'},'🔓 PAINEL ADMIN'),h('div',{style:'height:10px'}),title,
+      h('div',{class:'row'},ver,tag),body,link,
+      h('div',{style:'margin:0 0 10px'},fin,h('button',{class:'btn sm',onclick:()=>fin.click()},'📎 ANEXAR ARQUIVO'),fileBox),err,
+      h('div',{class:'acts'},
+        h('button',{class:'btn sm',onclick:()=>{unlocked=false;adminCode='';render();}},'BLOQUEAR'),
+        h('button',{class:'btn red',onclick:async()=>{
+          if(!title.value.trim()||!body.value.trim()){err.hidden=false;err.textContent='Preencha título e texto.';return;}
+          const lk=link.value.trim();
+          try{
+            err.hidden=false;err.textContent='Publicando…';
+            await store.addUpdate({title:title.value.trim(),version:ver.value.trim(),tag:tag.value,body:body.value.trim(),link:/^https:\/\//.test(lk)?lk:'',files:picked.map(f=>({name:f.name,size:f.size,data:f.data}))});
+            await refresh();render();
+          }catch(e){err.hidden=false;err.textContent='Erro ao publicar: '+e.message;}
+        }},'PUBLICAR'))));
+  }
+  if(!updates.length)box.append(h('div',{class:'empty'},'Nenhuma novidade ainda. Volte em breve! 🎬'));
+  updates.forEach((u,i)=>{
+    const t=TAGS[u.tag]?u.tag:'att';
+    box.append(h('article',{class:'card'+(i===0?' feat':'')},
+      i===0?h('span',{class:'star'},'NOVO!'):null,
+      h('div',{class:'meta'},h('span',{class:'chip t-'+t},TAGS[t]),u.version?h('span',{class:'ver'},u.version):null,h('span',{},fmt(u.created_at))),
+      h('h2',{},u.title),renderBody(u.body),renderFiles(u),
+      unlocked?delBtn(u.id,()=>store.del('update',u.id)):null));
+  });
+  return box;
+}
+
+/* ---------- Comunidade ---------- */
+function renderCommunity(){
+  const box=h('div');
+  const name=h('input',{placeholder:'Seu nome',maxlength:'30',value:LS.get('ej_name','')});
+  const text=h('textarea',{placeholder:'Compartilhe dicas, ideias, bugs ou fan arts…',maxlength:'1000'});
+  const cnt=h('span',{class:'cnt'},'0/1000');
+  text.addEventListener('input',()=>cnt.textContent=text.value.length+'/1000');
+  const err=h('div',{class:'note'});err.hidden=true;
+  box.append(h('div',{class:'card'},name,text,err,
+    h('div',{class:'acts'},cnt,h('button',{class:'btn red',onclick:async()=>{
+      const v=text.value.trim(), n=name.value.trim();
+      if(!n){err.hidden=false;err.textContent='Escreva seu nome.';return;}
+      if(!v)return;
+      LS.set('ej_name',n);
+      try{await store.addPost(n,v);await refresh();render();}
+      catch(e){err.hidden=false;err.textContent='Erro ao postar: '+e.message;}
+    }},'POSTAR'))));
+  if(!posts.length)box.append(h('div',{class:'empty'},'Ninguém postou ainda. Seja o primeiro! 🎭'));
+  posts.forEach(p=>{
+    const nm=String(p.author||'Jogador');
+    box.append(h('article',{class:'card post'},
+      h('div',{class:'av',style:'background:hsl('+hue(nm)+' 50% 38%)'},nm[0].toUpperCase()),
+      h('div',{},
+        h('div',{class:'meta'},h('strong',{style:'color:var(--fg,var(--ink))'},nm),h('span',{},fmt(p.created_at))),
+        h('p',{class:'body',style:'margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere'},p.text),
+        unlocked?delBtn(p.id,()=>store.del('post',p.id)):null)));
+  });
+  return box;
+}
+
+/* ---------- Código (desbloqueia só nesta visita) ---------- */
+let lastTry=0;
+function renderCode(){
+  const box=h('div');
+  if(unlocked){
+    box.append(h('div',{class:'card lock'},h('div',{class:'ic'},'🔓'),h('h2',{},'Painel desbloqueado'),
+      h('p',{class:'body'},'Vale até você sair ou recarregar a página.'),
+      h('div',{class:'acts',style:'justify-content:center'},
+        h('button',{class:'btn',onclick:()=>go('u')},'IR AO PAINEL'),
+        h('button',{class:'btn sm',onclick:()=>{unlocked=false;adminCode='';render();}},'BLOQUEAR'))));
+    return box;
+  }
+  const inp=h('input',{placeholder:'XXXXXXXX-XXXXXXXX-XXXXXXXX-…',autocomplete:'off',autocapitalize:'characters',spellcheck:'false'});
+  const msg=h('div',{class:'note'});msg.hidden=true;
+  box.append(h('div',{class:'card'},h('h2',{},'🔑 Código Dev'),
+    h('p',{class:'body'},'Cole o código para desbloquear o painel admin.'),inp,msg,
+    h('div',{class:'acts'},h('button',{class:'btn red',onclick:async()=>{
+      if(Date.now()-lastTry<2000)return;lastTry=Date.now();
+      const c=inp.value.trim();let ok=false;
+      try{ok=await store.checkCode(c);}catch(e){msg.hidden=false;msg.textContent='Erro: '+e.message;return;}
+      if(!ok){msg.hidden=false;msg.textContent='Código inválido.';return;}
+      unlocked=true;adminCode=c;go('u');
+    }},'DESBLOQUEAR'))));
+  return box;
+}
+
+refresh(true);
+if(REMOTE)setInterval(()=>refresh(false),30000);
+</script>
+</body>
+</html>
